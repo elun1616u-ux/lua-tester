@@ -1,4 +1,4 @@
-name: Build EXE
+name: Build Windows EXE
 
 on:
   push:
@@ -22,10 +22,10 @@ jobs:
           
       - name: Build EXE
         run: |
-          pyinstaller --onefile --windowed --name="App" main.py
+          pyinstaller --onefile --windowed --name="LuaTester" main.py
           
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
-          name: Windows-App
-          path: dist/App.exe
+          name: LuaTester-Windows
+          path: dist/LuaTester.exe
