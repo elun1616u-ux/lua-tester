@@ -1,4 +1,3 @@
-)
         self.log("--- Запуск скрипта ---")
         try:
             lua = LuaRuntime(unpack_returned_tuples=True)
